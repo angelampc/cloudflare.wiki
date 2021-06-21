@@ -1,6 +1,6 @@
 ## How to start using the XXX app
 ### Summary
-In this document you will find instructions how to you start using the XXX app your mobile phone (Android or iPhone).
+In this document you will find instructions on how to start using the XXX app your mobile phone (Android or iPhone).
 ### Prerequisites
 You will need to go to the Apple Store or the Google Play Store and install the XXX app. Make sure the application is installed on your phone. You can use the search field to check if you have the app.
 ### Steps
