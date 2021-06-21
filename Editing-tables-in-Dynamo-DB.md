@@ -22,7 +22,7 @@ You will need to have access to https://console.aws.amazon.com/ Make sure you ha
 2. Choose the region XXX for production.
 3. Select "Tables" and the table you would like to edit.
 4. In the selected table, go to the tab “Items”. 
-5. From the drop down menu, you will now select "Query" to search for the table item you want to edit. In production, we will not do "Scan" because it's more costly as it processes the whole table and it can also create an error if a server is also doing a "Query" or a "Scan" at the same time as you.
+5. From the drop down menu, you will now select "Query" to search for the table item you want to edit. In production, we will not do "Scan" because it's more costly as it processes the whole table and it can also create an error if a server is also doing a "Query" or a "Scan" at the same time as you. In staging this is not a problem, as users will not be affected.
 5. You need to generate a hash of the sentence/word you want to edit. (You can generate the hash here: https://www.xorbin.com/tools/sha256-hash-calculator). 
 6. Copy the hash to the the field value of "String =" but don't forget to write def_ before the hash.
 7. The result of your search will be presented on a table and you can now edit the column that you need to change.
