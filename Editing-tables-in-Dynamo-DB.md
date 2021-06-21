@@ -18,7 +18,7 @@ You will need to have access to https://console.aws.amazon.com/ Make sure you ha
 
 **Editing tables in production:**
 
-1. Do steps 1 and 2 from the list above.
+1. Go to Services -> Database -> Dynamo DB.
 2. Choose the region XXX for production.
 3. Select "Tables" and the table you would like to edit.
 4. In the selected table, go to the tab “Items”. 
