@@ -7,7 +7,7 @@ You will need to go to the Apple Store or the Google Play Store and install the 
 1. Tap the XXX app on your screen.
 2. On the first screen, you need to ask the question "why are you practicing English" by choosing from a list of options.
 3. On the following screen, you need to choose your native language.
-4. You need to specify what is your English level (beginner, intermediate and advanced).
+4. On the next screen you need to specify what is your English level (beginner, intermediate and advanced).
 5. After that you need to define your practice goals (casual, medium or serious practice).
 6. You also need to define at what time you want daily reminders to be sent (morning, noon or evening).
 7. You are ready to get started! 
