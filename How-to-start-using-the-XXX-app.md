@@ -5,11 +5,11 @@ In this document you will find instructions on how to start using the XXX app on
 You will need to go to the Apple Store or the Google Play Store and install the XXX app. Make sure the application is installed on your phone. You can use the search field to check if you have the app.
 ### Steps
 1. Tap the XXX app on your screen.
-2. On the first screen, you need to ask the question "why are you practicing English" by choosing from a list of options.
+2. On the first screen, you need to ask the question "Why are you practicing English?" by choosing from a list of options.
 3. On the following screen, you need to choose your native language.
-4. On the next screen you need to specify what is your English level (beginner, intermediate or advanced).
+4. On the next screen, you need to specify what is your English level (beginner, intermediate or advanced).
 5. After that you need to define your practice goals (casual, medium or serious practice).
-6. You also need to define at what time you want daily reminders to be sent (morning, noon or evening).
+6. You also need to define at what time you want daily reminders to be sent to you (morning, noon or evening).
 7. You are ready to get started! 
 
 **After installing the app and deciding on your settings, you can choose your paying plan:**
